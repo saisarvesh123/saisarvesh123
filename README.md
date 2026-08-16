@@ -1,16 +1,40 @@
-## Hi there 👋
+1. Header
 
-<!--
-**saisarvesh123/saisarvesh123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi 👋 I'm Sai Harer
+Final Year Computer Engineering Student
 
-Here are some ideas to get you started:
+2. About Me
+🎓 Computer Engineering student at UMIT, SNDT Women's University
+💻 Interested in Software Development & Data Analytics
+📊 Python, SQL, Power BI, Tableau
+🌐 Web Development
+🔐 Blockchain / cybersecurity interest
+🚀 Currently preparing for placements
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+3. Tech Stack
+Python
+Java
+C/C++
+SQL/MySQL
+HTML/CSS/JavaScript
+React
+Django
+Power BI
+Tableau
+Git/GitHub
+
+4. Featured Projects
+Your strongest ones:
+🔐 BlockVerify — Blockchain document verification
+💰 Personal Finance Manager — Java
+🚦 Traffic Accident Analysis — Python + Streamlit
+📊 Swiggy Data Analysis — Power BI
+👥 HR Analytics Dashboard — Tableau
+These are already visible on your GitHub profile.
+
+5. GitHub Stats
+Contribution stats
+Top languages
+Streak
+Profile views
+
